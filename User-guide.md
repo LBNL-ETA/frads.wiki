@@ -1,6 +1,6 @@
 _frads_ provides the users with a series of command-line tools along with the library they use on the backend. A user can use the command-line tools direct to complete most of the day-to-day simulation routines; she can also use the library functions to build customized workflows. Because the command-line tools uses the _frads_ library, they also serve as examples of using the library.
 
-## Commandline tools
+## Command-line tools
 ### mrad
 ```shell
 mrad.py init
