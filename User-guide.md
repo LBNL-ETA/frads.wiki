@@ -4,6 +4,10 @@ _frads_ provides the users with a series of command-line tools along with the li
 ### mrad
 ```shell
 mrad.py init
+mrad.py run
+```
+```shell
+mrad.py run room.cfg
 ```
 ### eprad
 ### genmtx
