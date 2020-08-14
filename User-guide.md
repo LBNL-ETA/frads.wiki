@@ -2,13 +2,21 @@ _frads_ provides the users with a series of command-line tools along with the li
 
 ## Command-line tools
 ### mrad
-```shell
+mrad is the executive program that is similar to *rad* program you can find in Radiance for matrix-based simulation.
+
+Because the configuration file will be slightly more complicated than a *.rif* file that *rad* uses, a default *run.cfg* file can be generated using a **default file structure** from where the command is executed:
+```
 mrad.py init
 ```
+A *run.cfg* file will be generated as a result. The configuration file can then be opened and modified accordingly. The configuration file is essentially a Python *dictionary* that can be parsed with Python configparser standard library.
 
-```shell
+Once done, use
+```
 mrad.py run
 ```
+to commence the simulation.
+
+If you would like to run the simulation using a specific configuration file that you have made separately, e.g. room.cfg, use:
 ```shell
 mrad.py run room.cfg
 ```
